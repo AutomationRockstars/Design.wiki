@@ -16,7 +16,7 @@ Reporting is responsible for integrating with CI/CD pipelines and providing APIs
 
 Armour combines leading open source tools, enhancing their basic functionality.
 
-Design 
+### Design 
 
 Selenium WebDriver provides functionality to drive user actions on different browsers. Armor utilizes this functionality  and extends it with 
 * plugable driver factory 
@@ -29,18 +29,24 @@ SikuliX is a tool to recognise controls using images. Armor allows to mix in thi
 
 Armor provides best in class test data management allowing to plug different test data services. Test Data entries are available as DTOs by creating interfaces.
 
-Excecution
+### Excecution
 
 Junit
+
 Cucumber-JVM
+
 JBehave
+
 Groovy
+
 Apache Configuration
+
 Hamcrest
 
-Reporting
+### Reporting
 
 Allure is an open source framework to create test execution reports. It is available in Armor out of the box
 
 Testing Events and Processing 
+
 Jenkins Plugin
