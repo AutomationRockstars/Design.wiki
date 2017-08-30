@@ -20,6 +20,7 @@ Armour combines leading open source tools, enhancing their basic functionality.
 
 #### UI Testing
 ![Architecture of UI elements](https://automationrockstars.github.io/image/uiArchitecture.png)
+<br>
 Selenium WebDriver provides functionality to drive user actions on different browsers. Armor utilizes this functionality  and extends it with 
 * plugable driver factory 
 * plugable UI object 
